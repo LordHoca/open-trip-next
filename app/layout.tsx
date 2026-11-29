@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   title: { default: `${SITE_NAME} — Island, Made Easy`, template: `%s — ${SITE_NAME}` },
   description:
     "Trip privat ke Kepulauan Seribu bersama RFA: Pulau Tidung, Pari, Pramuka, Harapan, dan Sepa. Lihat harga paket, fasilitas, dan rundown.",
-  icons: { icon: "/assets/images/profile%20web%20rfa.png" },
+  icons: { icon: "/assets/images/profile web rfa.png" },
   openGraph: { siteName: SITE_NAME, locale: "id_ID", type: "website" }
 };
 
